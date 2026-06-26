@@ -43,6 +43,54 @@ An AI-powered career assistant that analyzes your resume, searches live jobs, ma
 
 ---
 
+## 🗺️ Future Features / Roadmap
+
+Planned enhancements for upcoming releases:
+
+### 🤖 Auto-Apply Agent
+- Automated job application submission for matched roles above a configurable score threshold
+- Smart application queue with per-platform rate limiting (Adzuna, LinkedIn, company portals)
+- Application tracking dashboard — applied, pending, viewed, rejected status
+- Daily/weekly application caps with user-defined approval mode (auto vs. review-before-send)
+
+### 📄 Deep Resume Analysis
+- ATS (Applicant Tracking System) compatibility scoring
+- Section-by-section quality scoring (impact statements, quantified achievements, formatting consistency)
+- Keyword density analysis against target job descriptions
+- Readability and conciseness scoring
+
+### ✍️ AI-Based Resume Rewriting
+- One-click AI resume tailoring per job posting — rewrites bullet points to mirror job description keywords
+- Side-by-side before/after diff view of suggested edits
+- Multiple resume "versions" saved and tracked per job application
+- Export tailored resume directly to PDF/DOCX
+
+### 🎤 Expanded Interview Preparation
+- Mock interview mode with AI-simulated interviewer (voice or text-based Q&A)
+- Real-time feedback on answer structure (STAR method scoring)
+- Company-specific interview question banks scraped from public sources
+- Behavioral + technical difficulty progression based on role seniority
+
+### 🔔 Job Alerts & Notifications
+- Saved search alerts with email/push notifications for new matching postings
+- Daily digest of top N new matches above a score threshold
+
+### 📈 Career Path Intelligence
+- Skill-to-role progression mapping (e.g., "3 skills away from Senior X")
+- Salary negotiation insights based on market data and user's match score
+- Personalized learning path recommendations (courses, certifications) tied to skill gaps
+
+### 🔗 Integrations
+- LinkedIn profile import as an alternative to PDF resume upload
+- Calendar integration for interview scheduling
+- Applicant Tracking System (ATS) export formats for recruiters/career coaches
+
+### 🌐 Multi-Resume & Multi-Profile Support
+- Manage multiple resume versions for different career tracks (e.g., Backend vs. Data Science)
+- Profile comparison view to see which resume version performs best across job matches
+
+---
+
 ## 🛠️ Tech Stack
 
 | Layer | Technology |
